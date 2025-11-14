@@ -10,8 +10,8 @@ export default {
     extend: {
       colors: {
         light: "#f6f6e9",
-        primary: "#3d81a8", //our main blue
-        primaryLight: "#4b94be", //our main blue but lighter
+        primary: "#2C9650", //our main blue
+        primaryLight: "#78f0a3", //our main blue but lighter
         secondary: "#a89a64",
         heading: "#f8e894",
         yellow: "#fff4c3",
@@ -20,7 +20,7 @@ export default {
         primaryText: "#cfcfcf", //grayish text
         blackColor: "#272727",
         navWhite: "#FFFDF9",
-        bgblue: "#d9f0f8",
+        bgblue: "#78f0a3",
         faqColor: "#d7e5ea",
         offWhite: "#F0F6F9",
       },

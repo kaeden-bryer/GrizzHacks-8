@@ -53,9 +53,9 @@ const Hero = () => {
           </div>
           <div className="flex items-center justify-center -mt-24">
             <img
-              src="/pondimg.png"
+              src="/tropical-hero.png"
               alt="pond cartoon"
-              className="scale-[75%]"
+              className="scale-[100%]"
             />
           </div>
         </section>
